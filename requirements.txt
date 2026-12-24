@@ -1,0 +1,19 @@
+# Quantum machine learning
+pennylane==0.45.1
+
+# Data processing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Image processing
+Pillow
+opencv-python
+
+# Utilities
+tqdm
