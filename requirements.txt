@@ -1,0 +1,23 @@
+# Deep learning
+torch
+torchvision
+
+# Quantum machine learning
+pennylane
+
+# Data processing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Image processing
+Pillow
+opencv-python
+
+# Utilities
+tqdm
