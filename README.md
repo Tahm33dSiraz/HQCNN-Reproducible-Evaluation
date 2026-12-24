@@ -283,7 +283,7 @@ The experimental workflow was executed using fresh notebook environments. The po
 Clone or download the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/HQCNN-Reproducible-Evaluation.git
+git clone https://github.com/Tahm33dSiraz/HQCNN-Reproducible-Evaluation.git
 cd HQCNN-Reproducible-Evaluation
 ```
 
