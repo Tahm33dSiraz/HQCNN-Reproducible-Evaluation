@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or its associated research outputs, please cite this repository and the accompanying research article."
+title: "Beyond Accuracy: A Reproducible Evaluation Framework for Hybrid Quantum-Classical Brain Tumor Classification"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Siraz
+    given-names: Tahmeed
+keywords:
+  - Brain tumor classification
+  - Hybrid quantum-classical learning
+  - Quantum machine learning
+  - Reproducible research
+  - Medical image classification
+abstract: "Research code and experimental outputs for a reproducible evaluation of hybrid quantum-classical and classical deep learning models for four-class brain tumor MRI classification."
