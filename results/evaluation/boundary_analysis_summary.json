@@ -1,0 +1,44 @@
+{
+  "definition": "mean of HQCNN-Full and HQCNN-QRemoved maximum-softmax confidence",
+  "original_window_sweep": [
+    [
+      0.51,
+      0.65
+    ],
+    [
+      0.45,
+      0.7
+    ],
+    [
+      0.4,
+      0.75
+    ],
+    [
+      0.35,
+      0.8
+    ]
+  ],
+  "primary_inference": "exact McNemar on one representative per exact pixel group",
+  "original_fisher_test": "retained as exploratory/historical statistic; not treated as the primary paired test",
+  "main_0.40_0.75": {
+    "confidence_low": 0.4,
+    "confidence_high": 0.75,
+    "n_all_test_records": 140.0,
+    "full_accuracy": 0.6285714286,
+    "qremoved_accuracy": 0.3142857143,
+    "full_minus_qremoved_accuracy": 0.3142857143,
+    "both_correct": 37.0,
+    "full_only_correct": 51.0,
+    "qremoved_only_correct": 7.0,
+    "neither_correct": 45.0,
+    "original_fisher_exact_p_exploratory": 0.0003547823,
+    "n_unique_exact_image_groups": 135.0,
+    "mcnemar_full_correct_qremoved_wrong": 49.0,
+    "mcnemar_full_wrong_qremoved_correct": 7.0,
+    "mcnemar_exact_p_primary": 7.5e-09,
+    "cluster_bootstrap_ci95_low": 0.2148148148,
+    "cluster_bootstrap_ci95_high": 0.4074074074,
+    "bootstrap_replicates": 5000.0,
+    "mcnemar_holm_p_primary": 2.24e-08
+  }
+}

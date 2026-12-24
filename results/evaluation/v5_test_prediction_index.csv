@@ -1,0 +1,12 @@
+model,seed,prediction_file,n_test,accuracy,macro_f1
+HQCNN-Full,42,HQCNN_Full_seed42_test_predictions.csv,1600,0.859375,0.8560212340279911
+HQCNN-Full,123,HQCNN_Full_seed123_test_predictions.csv,1600,0.85625,0.8535255487605569
+HQCNN-Full,7,HQCNN_Full_seed7_test_predictions.csv,1600,0.85875,0.8555029100564239
+HQCNN-QRemoved,42,HQCNN_QRemoved_seed42_test_predictions.csv,1600,0.808125,0.8017385805121907
+HQCNN-Frozen,42,HQCNN_Frozen_seed42_test_predictions.csv,1600,0.780625,0.7696853339566183
+HQCNN-Scrambled,42,HQCNN_Scrambled_seed42_test_predictions.csv,1600,0.804375,0.7994130630102738
+HQCNN-Attention,42,HQCNN_Attention_seed42_test_predictions.csv,1600,0.881875,0.8804481695184257
+ResNet-50-Pretrained,42,ResNet_50_Pretrained_seed42_test_predictions.csv,1600,0.9425,0.9416998686079388
+EfficientNet-B0-Pretrained,42,EfficientNet_B0_Pretrained_seed42_test_predictions.csv,1600,0.939375,0.9391148438105497
+ResNet-50-Scratch,42,ResNet_50_Scratch_seed42_test_predictions.csv,1600,0.903125,0.901437650696054
+EfficientNet-B0-Scratch,42,EfficientNet_B0_Scratch_seed42_test_predictions.csv,1600,0.913125,0.9120289275364217

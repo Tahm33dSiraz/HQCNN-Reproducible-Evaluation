@@ -1,0 +1,5 @@
+,glioma,meningioma,notumor,pituitary
+glioma,0.575,0.205,0.1775,0.0425
+meningioma,0.0375,0.5825,0.25,0.13
+notumor,0.0,0.0025,0.995,0.0025
+pituitary,0.005,0.025,0.0,0.97
