@@ -1,0 +1,9 @@
+{
+  "definition": "top 20% of test samples by HQCNN-Full mean classwise MC-Dropout probability standard deviation",
+  "mc_passes": 30,
+  "uncertainty_threshold": 0.04383074641227722,
+  "n": 320,
+  "full_accuracy": 0.515625,
+  "qremoved_accuracy": 0.321875,
+  "full_minus_qremoved_accuracy": 0.19374999999999998
+}
