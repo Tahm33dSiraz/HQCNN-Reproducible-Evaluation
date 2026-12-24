@@ -1,4 +1,5 @@
 # Beyond Accuracy: A Reproducible Evaluation Framework for Hybrid Quantum–Classical Brain Tumor Classification
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25597798.svg)](https://doi.org/10.5281/zenodo.25597798)
 
 Official research repository for the manuscript **"Beyond Accuracy: A Reproducible Evaluation Framework for Hybrid Quantum–Classical Brain Tumor Classification."**
 
@@ -397,9 +398,9 @@ The `requirements.txt` file provides the additional package dependencies. Packag
 
 ## 10. Citation
 
-If you use this repository in your research, please cite the associated manuscript.
+If you use this repository, please cite the archived software:
 
-The repository will be archived through Zenodo. Its DOI will be added to this section following the initial GitHub release.
+Siraz, T. (2026). Beyond Accuracy: A Reproducible Evaluation Framework for Hybrid Quantum-Classical Brain Tumor Classification (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25597798
 
 ### Dataset References
 
