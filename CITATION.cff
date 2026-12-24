@@ -3,6 +3,8 @@ message: "If you use this code or its associated research outputs, please cite t
 title: "Beyond Accuracy: A Reproducible Evaluation Framework for Hybrid Quantum-Classical Brain Tumor Classification"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25597798
+repository-code: "https://github.com/Tahm33dSiraz/HQCNN-Reproducible-Evaluation"
 license: MIT
 authors:
   - family-names: Siraz
