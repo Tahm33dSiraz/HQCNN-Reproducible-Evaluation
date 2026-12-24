@@ -1,0 +1,9 @@
+sample_id,true_class,selection_role,full_prediction,full_confidence
+Testing/glioma/Te-gl_265.jpg,glioma,highest_confidence_correct,glioma,0.99539703
+Testing/glioma/Te-gl_58.jpg,glioma,highest_confidence_incorrect,notumor,0.9959842
+Testing/meningioma/Te-me_99.jpg,meningioma,highest_confidence_correct,meningioma,0.9803059
+Testing/meningioma/Te-me_71.jpg,meningioma,highest_confidence_incorrect,notumor,0.9964568
+Testing/notumor/Te-no_359.jpg,notumor,highest_confidence_correct,notumor,0.9968305
+Testing/notumor/Te-no_150.jpg,notumor,lowest_confidence_correct_fallback_no_error_in_class,notumor,0.6617577
+Testing/pituitary/Te-pi_210.jpg,pituitary,highest_confidence_correct,pituitary,0.9957367
+Testing/pituitary/Te-pi_323.jpg,pituitary,highest_confidence_incorrect,meningioma,0.9492321
