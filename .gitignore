@@ -1,1 +1,56 @@
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+**/kaggle.json
+credentials.json
+secrets/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+
+# Local datasets and downloaded archives
+/data/
+/datasets/
+/input/
+*.zip
+*.tar
+*.tar.gz
 
