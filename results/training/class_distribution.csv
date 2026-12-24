@@ -1,0 +1,4 @@
+split,glioma,meningioma,notumor,pituitary
+test,400,400,400,400
+train,1187,1104,1183,1190
+validation,209,194,208,210

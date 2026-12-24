@@ -1,0 +1,320 @@
+{
+  "version": "V5.2-original-trial-preserved-revision",
+  "models": [
+    "HQCNN-Full",
+    "HQCNN-QRemoved",
+    "HQCNN-Frozen",
+    "HQCNN-Scrambled",
+    "HQCNN-Attention",
+    "ResNet-50-Pretrained",
+    "EfficientNet-B0-Pretrained",
+    "ResNet-50-Scratch",
+    "EfficientNet-B0-Scratch"
+  ],
+  "run_seeds": {
+    "HQCNN-Full": [
+      42,
+      123,
+      7
+    ],
+    "HQCNN-QRemoved": [
+      42
+    ],
+    "HQCNN-Frozen": [
+      42
+    ],
+    "HQCNN-Scrambled": [
+      42
+    ],
+    "HQCNN-Attention": [
+      42
+    ],
+    "ResNet-50-Pretrained": [
+      42
+    ],
+    "EfficientNet-B0-Pretrained": [
+      42
+    ],
+    "ResNet-50-Scratch": [
+      42
+    ],
+    "EfficientNet-B0-Scratch": [
+      42
+    ]
+  },
+  "expected_runs": 11,
+  "selected_full_seed": 42,
+  "hpo_performed": false,
+  "hpo_compute_cost": "Not applicable; fixed hyperparameters retained.",
+  "dataset_audit_fingerprint": "8a2c7ca13f82b91a8b65f84d0843abb2920daf446301d0f4a6ae19c8641f816f",
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "split_counts": {
+    "train": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "validation": {
+      "glioma": 209,
+      "meningioma": 194,
+      "notumor": 208,
+      "pituitary": 210
+    },
+    "test": {
+      "glioma": 400,
+      "meningioma": 400,
+      "notumor": 400,
+      "pituitary": 400
+    }
+  },
+  "optimizer": {
+    "HQCNN": "Adam",
+    "classical_baselines": "AdamW"
+  },
+  "pretrained_initialization": {
+    "ResNet-50": "torchvision ResNet50_Weights.IMAGENET1K_V1",
+    "EfficientNet-B0": "torchvision EfficientNet_B0_Weights.IMAGENET1K_V1",
+    "scratch_ablation": "weights=None"
+  },
+  "frozen_variant": "HQCNN-Frozen freezes CNN parameters only; BatchNorm running statistics retain the original train-mode behavior.",
+  "scrambled_variant": "HQCNN-Scrambled freezes randomly initialized quantum-layer parameters; the original source does not permute or scramble those parameters.",
+  "learning_rate": {
+    "HQCNN": 0.001,
+    "classical_baselines": 0.0001
+  },
+  "weight_decay": 0.0001,
+  "scheduler": {
+    "HQCNN": "OneCycleLR",
+    "classical_baselines": "ReduceLROnPlateau"
+  },
+  "epochs": {
+    "HQCNN-Full": 70,
+    "HQCNN-Scrambled": 70,
+    "HQCNN-QRemoved": 70,
+    "HQCNN-Frozen": 70,
+    "HQCNN-Attention": 70,
+    "classical_baselines": 50
+  },
+  "inference_timing": {
+    "warmup_runs": 10,
+    "timed_runs": 80,
+    "batch_size": 1,
+    "cuda_synchronized": true
+  },
+  "patience": {
+    "HQCNN-Full": 20,
+    "HQCNN-ablations": 8,
+    "classical_baselines": 8
+  },
+  "checkpoint_selection": "Maximum validation accuracy within each run; HQCNN-Full primary comparison seed selected by validation accuracy before test evaluation. All three HQCNN-Full seeds are still evaluated and reported.",
+  "hqcnn_full_seed_selection": "Validation accuracy only; official test labels and predictions are not used to choose a seed.",
+  "sampler": "Original Trial WeightedRandomSampler with replacement AND inverse-frequency weighted CrossEntropyLoss are both retained for HQCNN variants. Weights are recomputed from the V5.01 leakage-cleaned training manifest and normalized by the minimum raw inverse-frequency weight. This preserves the original two-part weighting mechanism; class counts and weights are exported in v5_weighting_audit.json.",
+  "weighting_audit": {
+    "HQCNN_Full_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": true
+    },
+    "HQCNN_Full_seed123": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": true
+    },
+    "HQCNN_Full_seed7": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": true
+    },
+    "HQCNN_QRemoved_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": true
+    },
+    "HQCNN_Frozen_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": true
+    },
+    "HQCNN_Scrambled_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": true
+    },
+    "HQCNN_Attention_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": true
+    },
+    "ResNet_50_Pretrained_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": false
+    },
+    "EfficientNet_B0_Pretrained_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": false
+    },
+    "ResNet_50_Scratch_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": false
+    },
+    "EfficientNet_B0_Scratch_seed42": {
+      "class_counts": {
+        "glioma": 1187,
+        "meningioma": 1104,
+        "notumor": 1183,
+        "pituitary": 1190
+      },
+      "normalized_class_weights": {
+        "glioma": 1.0025273799494525,
+        "meningioma": 1.0778985507246377,
+        "notumor": 1.0059171597633136,
+        "pituitary": 1.0
+      },
+      "weighted_sampler": true,
+      "weighted_cross_entropy": false
+    }
+  },
+  "entropy_tracking": {
+    "model": "HQCNN-Full",
+    "interval_epochs": 5,
+    "probe_sample_id": "Training/glioma/Tr-gl_1005.jpg",
+    "partition": "2|3 qubits",
+    "calculation": "full 5x5x3 StronglyEntanglingLayers weight tensor; corrected source indexing error"
+  },
+  "augmentation": [
+    "Resize(224,224)",
+    "RandomHorizontalFlip",
+    "RandomRotation(15)",
+    "RandomAffine(15, translate=(0.1,0.1), scale=(0.85,1.15))",
+    "ColorJitter(0.2,0.2)",
+    "ImageNet normalization"
+  ],
+  "quantum_simulator": "PennyLane default.qubit on CPU; not quantum hardware.",
+  "test_policy": "Official test loader created only after all model training and validation checkpoint selection are complete.",
+  "old_outputs_reused": false,
+  "notes": [
+    "Original Trial notebook sets ABLATION=70; the submitted manuscript Methods text states 50 epochs for QRemoved/Frozen. V5 follows the executable Trial configuration, and the revised Methods must report this actual schedule or explicitly justify a different one.",
+    "Attention and scratch-initialized baselines are reviewer-requested additions.",
+    "Pretrained baseline results are compared with matched scratch architectures.",
+    "The leakage-aware V5.01 split is a documented change from the original random split; the official Testing set is unchanged."
+  ]
+}

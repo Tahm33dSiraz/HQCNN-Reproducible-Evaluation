@@ -1,0 +1,178 @@
+{
+  "HQCNN_Full_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": true
+  },
+  "HQCNN_Full_seed123": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": true
+  },
+  "HQCNN_Full_seed7": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": true
+  },
+  "HQCNN_QRemoved_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": true
+  },
+  "HQCNN_Frozen_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": true
+  },
+  "HQCNN_Scrambled_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": true
+  },
+  "HQCNN_Attention_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": true
+  },
+  "ResNet_50_Pretrained_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": false
+  },
+  "EfficientNet_B0_Pretrained_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": false
+  },
+  "ResNet_50_Scratch_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": false
+  },
+  "EfficientNet_B0_Scratch_seed42": {
+    "class_counts": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "normalized_class_weights": {
+      "glioma": 1.0025273799494525,
+      "meningioma": 1.0778985507246377,
+      "notumor": 1.0059171597633136,
+      "pituitary": 1.0
+    },
+    "weighted_sampler": true,
+    "weighted_cross_entropy": false
+  }
+}

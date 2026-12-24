@@ -1,0 +1,87 @@
+{
+  "dataset_name": "Brain Tumor MRI Dataset by Masoud Nickparvar",
+  "dataset_root_name": "brain-tumor-mri-dataset",
+  "seed": 42,
+  "validation_ratio_target": 0.15,
+  "split_method": "Official Testing retained unchanged; Training images with exact decoded-RGB pixel hashes found in Testing excluded; remaining Training exact-pixel groups assigned wholly to train or validation using seeded subset-sum selection targeting 15% per class.",
+  "class_order": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "split_counts": [
+    {
+      "class": "glioma",
+      "train": 1187,
+      "validation": 209,
+      "test": 400,
+      "clean_training_source": 1396,
+      "excluded_exact_test_duplicates": 4,
+      "validation_target_15pct": 209,
+      "validation_actual": 209
+    },
+    {
+      "class": "meningioma",
+      "train": 1104,
+      "validation": 194,
+      "test": 400,
+      "clean_training_source": 1298,
+      "excluded_exact_test_duplicates": 102,
+      "validation_target_15pct": 194,
+      "validation_actual": 194
+    },
+    {
+      "class": "notumor",
+      "train": 1183,
+      "validation": 208,
+      "test": 400,
+      "clean_training_source": 1391,
+      "excluded_exact_test_duplicates": 9,
+      "validation_target_15pct": 208,
+      "validation_actual": 208
+    },
+    {
+      "class": "pituitary",
+      "train": 1190,
+      "validation": 210,
+      "test": 400,
+      "clean_training_source": 1400,
+      "excluded_exact_test_duplicates": 0,
+      "validation_target_15pct": 210,
+      "validation_actual": 210
+    }
+  ],
+  "class_distribution": {
+    "train": {
+      "glioma": 1187,
+      "meningioma": 1104,
+      "notumor": 1183,
+      "pituitary": 1190
+    },
+    "validation": {
+      "glioma": 209,
+      "meningioma": 194,
+      "notumor": 208,
+      "pituitary": 210
+    },
+    "test": {
+      "glioma": 400,
+      "meningioma": 400,
+      "notumor": 400,
+      "pituitary": 400
+    }
+  },
+  "total_source_images": 7200,
+  "total_manifest_images": 7085,
+  "excluded_training_exact_test_duplicates": 115,
+  "split_fingerprint_sha256": "8a2c7ca13f82b91a8b65f84d0843abb2920daf446301d0f4a6ae19c8641f816f",
+  "integrity_errors": 0,
+  "all_source_exact_duplicate_groups": 277,
+  "active_exact_duplicate_groups": 169,
+  "active_exact_cross_split_groups": 0,
+  "near_duplicate_pairs_phash_le_5_active_images": 2716,
+  "near_duplicate_cross_split_pairs_phash_le_5_active_images": 2685,
+  "duplicate_policy": "Exclude Training-source images with exact decoded-RGB pixel hashes matching any official Testing image. Keep exact duplicate groups together within train/validation. Retain all official Testing files unchanged. Flag pHash near duplicates for review without automatic deletion.",
+  "test_policy": "Official Testing directory retained with exactly the same 1,600 relative paths and labels; no model selection or test performance analysis in this notebook."
+}
